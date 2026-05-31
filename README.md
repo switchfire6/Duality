@@ -1,5 +1,7 @@
 # Interactive Double Slit Experiment
 
+> 🧪 _A curious-tinkerer experiment — built for fun and learning, not as professional software. Rough edges are half the charm._
+
 **[Live Demo](https://switchfire6.github.io/Duality/)**
 
 A web-based visualization of the double-slit experiment demonstrating wave-particle duality in quantum physics.
